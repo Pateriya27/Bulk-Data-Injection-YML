@@ -1,0 +1,27 @@
+org:
+  per:
+    id: 1002
+    name: Anurag
+    addrs: Sagar
+    age: 25
+    email: anu@gmail.com
+
+    fav-colors:
+    - color1
+    - color2
+
+    friends: [a,b,c]
+
+    phones: [111,2222,11123,555]
+
+    detail:
+      desg: mydesg
+      company: myCompany
+      salary: 25000
+
+spring:
+  config:
+    import:
+    - myFile.properties
+   
+    
